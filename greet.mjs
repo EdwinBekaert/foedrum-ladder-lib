@@ -10,4 +10,4 @@ export const greetAll = (names) =>
 
 /** The goodbye for a visitor called `name`, in French when `language` is 'fr' and in English otherwise. */
 export const farewell = (name, language = 'en') =>
-  language === 'fr' ? `Au revoir, ${language}!` : `Goodbye, ${name}!`;
+  language === 'fr' ? `Au revoir, ${name}!` : `Goodbye, ${name}!`;
