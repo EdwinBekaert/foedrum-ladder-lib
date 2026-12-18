@@ -7,3 +7,7 @@ export const greetAll = (names) =>
   names.length === 1
     ? greet(names[0])
     : `Hello, ${names.slice(0, -1).join(', ')} and ${names.at(-2)}!`;
+
+/** The goodbye for a visitor called `name`, in French when `language` is 'fr' and in English otherwise. */
+export const farewell = (name, language = 'en') =>
+  language === 'fr' ? `Au revoir, ${language}!` : `Goodbye, ${name}!`;
