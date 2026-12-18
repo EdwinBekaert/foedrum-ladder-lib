@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { greet } from './greet.mjs';
+import { greet, greetAll } from './greet.mjs';
 
 test('greets a visitor by name', () => {
   assert.equal(greet('Ann'), 'Hello, Ann!');
@@ -12,4 +12,8 @@ test('greets in French when the language is fr', () => {
 
 test('greets in English when the language is en', () => {
   assert.equal(greet('Ann', 'en'), 'Hello, Ann!');
+});
+
+test('greets a single visitor in a group greeting as greet does', () => {
+  assert.equal(greetAll(['Ann']), 'Hello, Ann!');
 });
