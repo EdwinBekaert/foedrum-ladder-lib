@@ -21,3 +21,7 @@ test('greets a single visitor in a group greeting as greet does', () => {
 test('says goodbye to a visitor by name', () => {
   assert.equal(farewell('Ann'), 'Goodbye, Ann!');
 });
+
+test('says goodbye in French by name when the language is fr', () => {
+  assert.equal(farewell('Ann', 'fr'), 'Au revoir, Ann!');
+});
