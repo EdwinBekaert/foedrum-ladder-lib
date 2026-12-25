@@ -25,3 +25,7 @@ test('says goodbye to a visitor by name', () => {
 test('says goodbye in French by name when the language is fr', () => {
   assert.equal(farewell('Ann', 'fr'), 'Au revoir, Ann!');
 });
+
+test('says goodbye in English by name when the language is en', () => {
+  assert.equal(farewell('Ann', 'en'), 'Goodbye, Ann!');
+});
